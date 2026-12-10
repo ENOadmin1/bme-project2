@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="760" viewBox="0 0 640 760" fill="none">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="640" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#29231F"/>
+      <stop offset=".58" stop-color="#111"/>
+      <stop offset="1" stop-color="#4B2117"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="252" y1="420" x2="436" y2="740" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF6A2A"/>
+      <stop offset="1" stop-color="#A83219"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="290" y1="190" x2="408" y2="390" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DDA77D"/>
+      <stop offset="1" stop-color="#9B6047"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" stroke="#FFF" stroke-opacity=".045"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="760" rx="28" fill="url(#background)"/>
+  <rect width="640" height="760" rx="28" fill="url(#grid)"/>
+  <circle cx="478" cy="164" r="118" stroke="#FF5A1F" stroke-opacity=".25" stroke-width="2"/>
+  <circle cx="478" cy="164" r="88" stroke="#FF5A1F" stroke-opacity=".16"/>
+  <path d="M124 648c14-110 54-177 143-207l53-17 65 3 52 15c87 25 126 95 138 206H124Z" fill="#171615" stroke="#F2EEE8" stroke-opacity=".18" stroke-width="2"/>
+  <path d="m250 437 70 65 67-65 41 13c-16 101-26 188-28 260H238c-2-75-12-162-27-260l39-13Z" fill="url(#shirt)"/>
+  <path d="m320 502 22 17-22 104-22-104 22-17Z" fill="#F2EEE8" fill-opacity=".92"/>
+  <path d="M292 382h60v70c0 20-13 36-30 36s-30-16-30-36v-70Z" fill="url(#skin)"/>
+  <path d="M265 266c0-61 25-98 68-98 53 0 82 37 82 100v69c0 59-37 104-83 104s-67-49-67-108v-67Z" fill="url(#skin)"/>
+  <path d="M257 279c-16-80 17-143 85-143 58 0 94 41 86 119-14-14-28-34-37-56-29 31-73 47-134 49v31Z" fill="#171413"/>
+  <path d="M286 291c9-7 21-7 30 0M347 291c9-7 21-7 30 0" stroke="#33221D" stroke-width="6" stroke-linecap="round"/>
+  <path d="M309 345c12 8 25 8 37 0" stroke="#653C30" stroke-width="5" stroke-linecap="round"/>
+  <path d="M205 433c-27 21-43 50-52 90l-17 78c-4 18 7 34 24 38 16 4 32-6 37-22l28-90M433 432c28 22 43 51 52 91l17 78c4 18-7 34-24 38-16 4-32-6-37-22l-28-90" fill="url(#skin)" stroke="#754B3E" stroke-width="3"/>
+  <rect x="48" y="52" width="106" height="42" rx="21" fill="#FF5A1F"/>
+  <text x="101" y="79" fill="#111" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="2">BME COACH</text>
+  <text x="320" y="708" fill="#F2EEE8" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle" letter-spacing="3">BODY · MIND · ENERGY</text>
+</svg>

@@ -1,0 +1,16 @@
+export const MEMBER_WORKOUT_TYPES = [
+  "Aerobics",
+  "Strength training",
+  "Yoga",
+  "Boxing",
+  "HIIT",
+  "Dance fitness",
+  "Circuit training",
+  "Boot camp",
+  "Mobility and flexibility",
+  "Outdoor fitness",
+  "Running",
+  "Walking",
+  "Cycling",
+  "Other",
+] as const;
